@@ -53,3 +53,9 @@ long minutes = result.get(TemporalUnit.MINUTES); // 1 minute
 long seconds = result.get(TemporalUnit.SECONDS); // 90 seconds
 long millis = result.get(TemporalUnit.MILLIS); // 3690000 milliseconds
 ```
+
+## Java Time Conversions
+
+`TemporalConversions` provides conversions between temporal values and Java time types.
+
+See [`TemporalConversions`](https://github.com/Xkyrell/ksTemporal/blob/main/temporal-core/src/main/java/me/xkyrell/temporal/TemporalConversions.java) for more details.
