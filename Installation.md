@@ -5,6 +5,27 @@ The library is divided into separate modules:
 - **`temporal-core`** - provides the core temporal API for creating and manipulating temporal values.
 - **`temporal-serializer`** - provides serialization and deserialization of temporal values.
 
+## Maven Setup
+
+Add the modules you need to your `pom.xml`:
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>me.xkyrell</groupId>
+        <artifactId>temporal-core</artifactId>
+        <version>{VERSION}</version>
+    </dependency>
+
+    <!-- Optional -->
+    <dependency>
+        <groupId>me.xkyrell</groupId>
+        <artifactId>temporal-serializer</artifactId>
+        <version>{VERSION}</version>
+    </dependency>
+</dependencies>
+```
+
 ## Gradle Setup (Kotlin DSL)
 
 Add the modules you need to your `build.gradle.kts`:
